@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+.highlight-high {
+  background-color: rgba(239, 68, 68, 0.25) !important;
+  border-left: 3px solid #ef4444;
+}
+
+.highlight-medium {
+  background-color: rgba(245, 158, 11, 0.25) !important;
+  border-left: 3px solid #f59e0b;
+}
+
+.highlight-low {
+  background-color: rgba(59, 130, 246, 0.2) !important;
+  border-left: 3px solid #3b82f6;
+}
